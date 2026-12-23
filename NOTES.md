@@ -59,7 +59,7 @@ power management:
 
 ```
 
-The existance of AVX is a good sign. 
+The existence of AVX is a good sign. 
 
 Example script:
 ```
